@@ -1,0 +1,13 @@
+BACKEND -
+cd backend
+npm install express cors jsonwebtoken bcryptjs fs-extra multer
+npm init -y
+npm install --save-dev nodemon
+npm start  
+http://localhost:9000
+
+FRONTEND -
+cd frontend
+npm start
+http://localhost:3000
+                                        
